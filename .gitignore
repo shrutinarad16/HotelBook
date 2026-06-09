@@ -1,0 +1,35 @@
+# Root .gitignore for HotelBook repository
+
+# Java / Maven build
+Backend/hotelbooking/target/
+Backend/hotelbooking/.mvn/wrapper/maven-wrapper.jar
+Backend/hotelbooking/*.log
+Backend/hotelbooking/*.iml
+Backend/hotelbooking/.idea/
+Backend/hotelbooking/.classpath
+Backend/hotelbooking/.project
+Backend/hotelbooking/.settings/
+
+# Backend sensitive configuration
+Backend/hotelbooking/src/main/resources/application.properties
+
+# Node / React
+Frontend/hotel-booking/hotel-booking-react-app/node_modules/
+Frontend/hotel-booking/hotel-booking-react-app/build/
+Frontend/hotel-booking/hotel-booking-react-app/.env
+Frontend/hotel-booking/hotel-booking-react-app/npm-debug.log*
+Frontend/hotel-booking/hotel-booking-react-app/yarn-debug.log*
+Frontend/hotel-booking/hotel-booking-react-app/yarn-error.log*
+
+# General
+*.DS_Store
+*.log
+.vscode/
+.env
+
+# GitHub package manager
+package-lock.json
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
